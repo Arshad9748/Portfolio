@@ -2,7 +2,7 @@ import React from 'react'
 
 const About = () => {
   return (
-    <div className='grid grid-cols-1 md:grid-cols-3 gap-4 pt-20  px-6  md:px-12 '>
+    <div className='grid grid-cols-1 md:grid-cols-3 gap-4 pt-20  px-6   md:px-12 '>
       <h3 className='text-neutral-600 text-sm '>ABOUT</h3>
       <div className='md:col-span-2 max-w-2xl text-justify text-sm/relaxed md:text-lg/relaxed text-neutral-400 text-pretty md:pt-16'>
       <p>
@@ -21,5 +21,5 @@ const About = () => {
     </div>
   )
 }
-
+ 
 export default About
